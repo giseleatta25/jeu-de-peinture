@@ -1,4 +1,3 @@
-/* Centrage et style global */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -16,7 +15,6 @@ body {
     gap: 25px;
 }
 
-/* Barre de boutons */
 .controls {
     display: flex;
     gap: 12px;
@@ -47,7 +45,6 @@ button:active {
     transform: scale(0.95);
 }
 
-/* Couleurs spécifiques aux boutons */
 #reset-boxes-color {
     background-color: #4b5563;
 }
@@ -64,7 +61,6 @@ button[data-color="purple"] {
     background-color: #8b5cf6;
 }
 
-/* Conteneur de la grille */
 .grid-container {
     background: #ffffff;
     padding: 20px;
@@ -82,7 +78,6 @@ button[data-color="purple"] {
     margin-bottom: 0;
 }
 
-/* Style des cases */
 .box {
     background-color: rgb(23, 65, 65);
     height: 100px;
